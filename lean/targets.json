@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-064821-B24B-GodsilMcKayUniformExponentialCorrection",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "98a6b5bfcfdceee0f49a793a946875989fa4eb12f554f5e16fd5495a10660b82",
+      "source": {
+        "revision": "127cc39bcbe0655c8fa6a9cc9cfab712fd3b81f1",
+        "path": "README.md",
+        "sha256": "902811d6d51660d5d7f5ecfa4c85e1fb7d838643e2e0f72c7c846b9b9a091052",
+        "authors": [
+          "C. D. Godsil",
+          "Brendan D. McKay"
+        ],
+        "locator": "Section 7, Conjecture C on printed page 43 (PDF page 25).",
+        "prior_credit": "Godsil and McKay record the row-extension lower bound from the van der Waerden theorem, which gives the conjectured lower inequality with constant zero. Eric Li gives quantitative asymptotics on sublinear ranges. The square asymptotic of Mineev and Devin, together with Stirling’s formula, refutes the upper bound. Schrijver’s matching bound also yields a refutation using row extensions."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $L(k,n)$ be the number of labelled $k\\times n$ Latin rectangles on $n$ symbols. Define the positive normalization\n$$\nB(k,n)=(n!)^k\\left(\\frac{[n;k]}{n^k}\\right)^n.\n$$\nGodsil and McKay conjectured that there exist real constants $0\\le c_1\\le c_2$ such that for every positive integer $n$ and every integer $k$ with $0\\le k\\le n$,\n$$\n\\exp\\!\\left(c_1\\frac{k^2}{n}\\right)\n\\le \\frac{L(k,n)}{B(k,n)}\n\\le \\exp\\!\\left(c_2\\frac{k^2}{n}\\right).\n$$",
+          "title": "Godsil–McKay Conjecture C on uniform exponential bounds for Latin rectangles",
+          "value": "Formalizing the conjecture fixes its proposed error scale across all row counts and makes the square endpoint available to a formal refutation."
+        },
+        "zh": {
+          "statement": "设 $L(k,n)$ 为使用 $n$ 个符号的有标号 $k\\times n$ 拉丁矩形数。定义正的归一化因子\n$$\nB(k,n)=(n!)^k\\left(\\frac{[n;k]}{n^k}\\right)^n.\n$$\nGodsil 与 McKay 猜想，存在实常数 $0\\le c_1\\le c_2$，使得对每个正整数 $n$ 和每个整数 $k$，当 $0\\le k\\le n$ 时均有\n$$\n\\exp\\!\\left(c_1\\frac{k^2}{n}\\right)\n\\le \\frac{L(k,n)}{B(k,n)}\n\\le \\exp\\!\\left(c_2\\frac{k^2}{n}\\right).\n$$",
+          "title": "Godsil–McKay 关于拉丁矩形计数统一指数界的猜想 C",
+          "value": "形式化该猜想可明确其对所有行数要求的误差尺度，并将方阵端点纳入可形式化验证的反证。"
+        }
+      }
+    }
+  }
 }
